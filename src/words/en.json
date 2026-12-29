@@ -1,0 +1,192 @@
+{
+  "site": {
+    "name": "DevHorizon",
+    "description": "A three-day conference for engineers who build the interfaces humans use every day.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu",
+    "line": "where code meets the machine",
+    "footer": "Footer menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "ticket": "Your ticket",
+    "mine": "Your schedule"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "tooMany": "Three questions in ten minutes is plenty. Let the others ask.",
+    "full": "All the tickets are gone."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "home": "Home",
+    "schedule": "Schedule",
+    "speakers": "Speakers",
+    "ticket": "Your ticket"
+  },
+  "home": {
+    "one": "where code meets",
+    "two": "the machine_",
+    "date": "Nov 15-17, 2027",
+    "venue": "Pier 70, SF",
+    "keynote": "Featured keynote",
+    "view": "View talk",
+    "tracks": "Tracks",
+    "speakers": "Featured_speakers",
+    "all": "View all speakers",
+    "highlights": "Schedule_highlights",
+    "full": "View full schedule"
+  },
+  "tracks": {
+    "keynote": {
+      "name": "Keynote",
+      "short": "Keynote",
+      "text": "Opening and closing sessions"
+    },
+    "frontend": {
+      "name": "Frontend",
+      "short": "Frontend",
+      "text": "Building modern interfaces for the web"
+    },
+    "performance": {
+      "name": "Performance",
+      "short": "Performance",
+      "text": "Make every millisecond count"
+    },
+    "accessibility": {
+      "name": "Accessibility",
+      "short": "A11y",
+      "text": "Building inclusive experiences for everyone"
+    },
+    "tooling": {
+      "name": "Tooling",
+      "short": "Tooling",
+      "text": "Level up your developer workflow"
+    }
+  },
+  "talk": {
+    "show": "Show details",
+    "hide": "Hide details",
+    "room": "Location: Room {room}",
+    "day": "Day {day}",
+    "star": "Keep “{title}” in your schedule",
+    "starred": "“{title}” is in your schedule. Take it out",
+    "when": "Day {day}, {start} to {end} in San Francisco. For you that’s {local}.",
+    "calendar": "Add to your calendar",
+    "ask": "Questions and details",
+    "one": "Talk",
+    "back": "Back to the schedule"
+  },
+  "schedule": {
+    "title": "Schedule",
+    "text": "Three days, twenty talks. Star the ones you want, and take them with you as a calendar.",
+    "filters": "Filter the talks",
+    "day": "Day 0{day}",
+    "mine": "My schedule",
+    "clear": "Clear",
+    "none": "Nothing here with these filters.",
+    "noneMine": "You have no stars on this day yet. Star a talk, and it will wait here.",
+    "export": "Take it to your calendar"
+  },
+  "speakers": {
+    "title": "Speakers",
+    "text": "Twenty people who build the interfaces humans use every day, and one talk from each.",
+    "more": "About {name}"
+  },
+  "questions": {
+    "title": "Ask {name}",
+    "text": "The most wanted questions get asked on stage.",
+    "name": "Your name",
+    "body": "Your question",
+    "send": "Ask it",
+    "done": "It’s on the list.",
+    "vote": "I want to know that too, {count}",
+    "none": "Nobody has asked yet. Go first.",
+    "remove": "Take it back"
+  },
+  "ticket": {
+    "title": "Your ticket",
+    "text": "It’s free, it’s yours, and it has a real barcode. You don’t need an account.",
+    "name": "Name on the ticket",
+    "role": "What you do",
+    "roleHint": "As you’d say it to somebody in the queue.",
+    "get": "Print my ticket",
+    "change": "Save the change",
+    "changed": "Reprinted.",
+    "admit": "Admit one",
+    "no": "No. {number}",
+    "share": "Share it",
+    "copied": "Link copied.",
+    "print": "Print it",
+    "of": "{name} is going to DevHorizon",
+    "ofText": "Three days at Pier 70, San Francisco. Get yours: it’s free.",
+    "yours": "Get yours",
+    "left": "No tickets left | One ticket left | {count} tickets left",
+    "days": "It starts today | Tomorrow | {count} days to go",
+    "edit": "Change what it says"
+  },
+  "footer": {
+    "text": "A three-day conference for engineers who build the interfaces humans use every day.",
+    "navigate": "Navigate",
+    "venue": "Venue",
+    "rights": "© 2027 DevHorizon. A sample conference.",
+    "top": "Back to top ↑"
+  }
+}
