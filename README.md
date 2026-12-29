@@ -2,7 +2,7 @@
 
 A tech conference: who speaks, when, and a ticket with your name on it.
 
-**Live:** https://LIVE
+**Live:** https://devhorizon-eight.vercel.app
 
 ## What it does
 
